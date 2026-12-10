@@ -11,7 +11,7 @@
 - **Websites:** Apache with virtual hosts, redirects, password-protected folders, WebDAV and caching. Each website's PHP can run as its own account.
 - **HTTPS:** self-signed certificates, certificate requests, or Let's Encrypt with automatic renewal.
 - **Databases:** MariaDB and PostgreSQL with users and nightly backups, plus Valkey for apps' caches and queues.
-- **Apps:** WordPress, MediaWiki, Nextcloud, Vaultwarden, Immich, Paperless-ngx, Docmost, Forgejo, Jellyfin and more, each with its own website. More come from [community profiles](https://github.com/MacOServe/macserv-apps#apps) (BentoPDF, An Otter Wiki, Beszel, Euro-Office Docs, FreshRSS, Kanboard and Termix so far), or import a `docker-compose.yml`.
+- **Apps**, each with its own website. Built in: WordPress, MediaWiki, Nextcloud, Vaultwarden, Uptime Kuma, Paperless-ngx, Docmost, Immich, OpenProject, ONLYOFFICE Docs, Forgejo, SFTPGo, AdGuard Home and Jellyfin. From [community profiles](https://github.com/MacOServe/macserv-apps#apps): BentoPDF, An Otter Wiki, Beszel, Euro-Office Docs, FreshRSS, Kanboard and Termix. Or import a `docker-compose.yml`.
 - **Sign-in** in front of your apps, with an optional one-time code or passkey.
 - **Containers** with Apple's own container tool.
 - **File sharing** with macOS's SMB server, Time Machine destinations, and sharing-only accounts and groups.
