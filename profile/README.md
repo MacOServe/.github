@@ -32,7 +32,7 @@
 
 | | |
 |---|---|
-| [macserv](https://github.com/MacOServe/macserv) | The app (Swift, SwiftUI), its privileged helper, and its help. GPL-3.0. |
+| [macserv](https://github.com/MacOServe/macserv) | The app (Swift, SwiftUI), its privileged helper, and its help. Apache-2.0. |
 | [macserv-apps](https://github.com/MacOServe/macserv-apps) | App profiles: short YAML files describing web apps that run in containers. Add yours with a pull request. MIT. |
 | [macoserve.github.io](https://github.com/MacOServe/macoserve.github.io) | The website and online help. |
 
